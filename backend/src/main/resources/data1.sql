@@ -1,0 +1,12 @@
+INSERT INTO product (name, price, available, desc, brand, release_date, category, quantity) VALUES
+                                                                                                ('Hyundai Creta', 1350000, TRUE, 'Compact SUV with advanced safety features', 'Hyundai', '2023-01-15', 'SUV', 25),
+                                                                                                ('Tata Nexon', 1100000, TRUE, 'Top-selling compact SUV with strong build quality', 'Tata Motors', '2022-11-10', 'SUV', 30),
+                                                                                                ('Maruti Swift', 800000, TRUE, 'Sporty hatchback with excellent mileage', 'Maruti Suzuki', '2023-03-05', 'Hatchback', 40),
+                                                                                                ('Mahindra Thar', 1650000, TRUE, 'Iconic off-road SUV with rugged design', 'Mahindra', '2023-02-20', 'SUV', 15),
+                                                                                                ('Kia Seltos', 1400000, TRUE, 'Premium SUV with great features and comfort', 'Kia', '2022-12-18', 'SUV', 20),
+                                                                                                ('Honda City', 1500000, TRUE, 'Premium sedan with refined engine performance', 'Honda', '2023-01-30', 'Sedan', 18),
+                                                                                                ('Maruti Baleno', 950000, TRUE, 'Premium hatchback with modern design', 'Maruti Suzuki', '2022-10-25', 'Hatchback', 35),
+                                                                                                ('Toyota Fortuner', 3800000, TRUE, 'Powerful luxury SUV with unbeatable reliability', 'Toyota', '2022-09-12', 'SUV', 10),
+                                                                                                ('Tata Harrier', 2000000, TRUE, 'Bold and spacious SUV with strong performance', 'Tata Motors', '2023-03-18', 'SUV', 12),
+                                                                                                ('Mahindra Scorpio N', 3000000, TRUE, 'Bold and spacious SUV with good performance', 'Mahindra', '2023-03-27', 'SUV', 9),
+                                                                                                ('Volkswagen Virtus', 2050000, TRUE, 'German-engineered sedan with powerful performance', 'Volkswagen', '2022-08-27', 'Sedan', 22);
